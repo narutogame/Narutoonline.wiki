@@ -1,3 +1,11 @@
+Naruto was roaming around Konoha when suddenly someone was eating Gingerbeard! Can you believe it?! Gingerbread in Naruto and during Christmas?!
+
+Naruto did try to offer some to Sakura, wishing her a Merry Christmas, but she launched the Gingerbread back at his face before he could even start to say anything...
+
+[naruto game online](http://naruto.oasgames.com/en/) had to rethink his way of showing his appreciation for all of them being together, instead, he thought about the annual Wishing Lanterns, guess what? Couldn’t have gone any better! He went near Teuchi’s Ichiraku Ramen, conveyed all his feelings into the Lantern and released it! When he realised, everyone was looking at the sky, wishing for their own hopes to become true!
+
+We would like to thank you all for your support and wish you a Merry Christmas! Below you can check this week's coming updates, which will be available on 12/22/16 and we ask that all of you have a look on it.
+
 1. "Daily Special" event added. Lots of goods with big discounts now! Ninjas can also use Discount Vouchers to buy the items at a lower price! Add value to your purchases!
 Event Period: Dec 22th – Dec 28th
 Requirements: Players must have reached Level 10 in order to participate.
