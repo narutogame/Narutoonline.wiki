@@ -12,7 +12,7 @@ One White Zetsu can create a whole army of Clones capable of facing the Five Gre
 Every time Tenten faces an opponent, she has an almost infinite supply of Ninja Tools that are ready to cause damage to the opponent; this is particularly obvious when wrestling for control over the tailed beasts’ Chakra over Obito’s control over its Chakra and when Tenten faces her own mirrored image. However, sometimes it seems she is only capable of throwing out her Ninja Tools instead of putting them to good use.
  
 4. The Most Lecherous: Jiraiya
-When you think about the word “pervert” in the Naruto universe, who is the first ninja that comes to your mind? Except for Jiraiya, can you think of any other? The first time both Jiraiya and Naruto met, Jiraiya was actually interested in Naruto’s Sexy Jutsu. Even though Naruto was in truth a male, Jiraiya managed to show interest for it, who was expecting that?!
+When you think about the word “pervert” in the Naruto universe, who is the first ninja that comes to your mind? Except for Jiraiya, can you think of any other? The first time both Jiraiya and Naruto met, Jiraiya was actually interested in Naruto’s Sexy Jutsu. Even though in [Game MMORPG Online](http://naruto.oasgames.com/en/) that Naruto was in truth a male, Jiraiya managed to show interest for it, who was expecting that?!
 
 5. Who Eats The Most Snacks: Choji
 When eating snacks, everyone is afraid of getting fat, which is the reality for everyone except Choji! In Choji’s case, the fatter he gets, the more powerful he gets! Even when fighting Jirobo, Choji was still eating snacks!
